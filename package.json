@@ -63,7 +63,7 @@
     "axios": "^1.13.6",
     "pretty": "^2.0.0"
   },
-  "packageManager": "pnpm@10.16.1+sha512.0e155aa2629db8672b49e8475da6226aa4bdea85fdcdfdc15350874946d4f3c91faaf64cbdc4a5d1ab8002f473d5c3fcedcd197989cf0390f9badd3c04678706",
+  "packageManager": "pnpm@10.34.11+sha512.bc4e8c2463d446173e639aec3a8182c91c420c54f168438c6b5f1547067a60a62ce7e120965f3c4d2c0d642864b6c883a73eb2cfb3bd6fe69abe2da83606866c",
   "engines": {
     "node": ">=22"
   },
